@@ -1,0 +1,124 @@
+{
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Sarah Mitchell",
+      "specialty": "Cardiology",
+      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.9,
+      "reviews": 284,
+      "experience": "15+ years",
+      "location": "Manhattan Medical Center",
+      "available": true,
+      "nextSlot": "Today, 3:00 PM"
+    },
+    {
+      "id": "2",
+      "name": "Dr. James Anderson",
+      "specialty": "Neurology",
+      "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.8,
+      "reviews": 198,
+      "experience": "12+ years",
+      "location": "Brooklyn Health Hub",
+      "available": true,
+      "nextSlot": "Tomorrow, 10:00 AM"
+    },
+    {
+      "id": "3",
+      "name": "Dr. Emily Chen",
+      "specialty": "Pediatrics",
+      "image": "https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.9,
+      "reviews": 342,
+      "experience": "18+ years",
+      "location": "Queens Family Clinic",
+      "available": true,
+      "nextSlot": "Today, 5:30 PM"
+    },
+    {
+      "id": "4",
+      "name": "Dr. Michael Roberts",
+      "specialty": "Orthopedics",
+      "image": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.7,
+      "reviews": 156,
+      "experience": "10+ years",
+      "location": "Manhattan Medical Center",
+      "available": false,
+      "nextSlot": "Next Week"
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "title": "Video Consultations",
+      "description": "Connect with specialists from the comfort of your home through secure, high-quality video calls.",
+      "icon": "Video",
+      "features": ["HD video quality", "Screen sharing", "Record sessions"]
+    },
+    {
+      "id": "2",
+      "title": "Easy Scheduling",
+      "description": "Book appointments online 24/7 with real-time availability and instant confirmations.",
+      "icon": "Calendar",
+      "features": ["Real-time slots", "SMS reminders", "Easy rescheduling"]
+    },
+    {
+      "id": "3",
+      "title": "Digital Health Records",
+      "description": "Access your complete medical history, prescriptions, and test results anytime.",
+      "icon": "FileText",
+      "features": ["Secure storage", "Share with doctors", "Download reports"]
+    },
+    {
+      "id": "4",
+      "title": "24/7 Care Support",
+      "description": "Our medical team is available around the clock for urgent consultations and advice.",
+      "icon": "Clock",
+      "features": ["Emergency support", "Nurse helpline", "Quick response"]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "1",
+      "name": "Jennifer Williams",
+      "role": "Marketing Director",
+      "image": "https://i.pravatar.cc/150?img=1",
+      "rating": 5,
+      "text": "The level of care I received at MediCare was exceptional. Dr. Mitchell took the time to explain everything thoroughly and made me feel completely at ease. The booking process was seamless, and I appreciated the follow-up care.",
+      "specialty": "Cardiology",
+      "doctor": "Dr. Sarah Mitchell"
+    },
+    {
+      "id": "2",
+      "name": "Robert Thompson",
+      "role": "Software Engineer",
+      "image": "https://i.pravatar.cc/150?img=3",
+      "rating": 5,
+      "text": "I was skeptical about video consultations, but MediCare changed my mind. The quality was excellent, and Dr. Anderson was incredibly professional. It saved me so much time while still receiving top-notch medical advice.",
+      "specialty": "Neurology",
+      "doctor": "Dr. James Anderson"
+    },
+    {
+      "id": "3",
+      "name": "Maria Garcia",
+      "role": "School Teacher",
+      "image": "https://i.pravatar.cc/150?img=5",
+      "rating": 5,
+      "text": "As a mother of three, finding quality pediatric care is crucial. Dr. Chen and her team have been wonderful with my children. The clinic is welcoming, and the staff is always patient and understanding.",
+      "specialty": "Pediatrics",
+      "doctor": "Dr. Emily Chen"
+    }
+  ],
+  "specializations": [
+    { "id": "1", "name": "Cardiology", "icon": "HeartPulse", "description": "Heart & cardiovascular care" },
+    { "id": "2", "name": "Neurology", "icon": "Brain", "description": "Brain & nervous system" },
+    { "id": "3", "name": "Pediatrics", "icon": "Baby", "description": "Children's health" },
+    { "id": "4", "name": "Orthopedics", "icon": "Bone", "description": "Bones & joints" },
+    { "id": "5", "name": "Ophthalmology", "icon": "Eye", "description": "Eye care & vision" },
+    { "id": "6", "name": "General Medicine", "icon": "Stethoscope", "description": "Primary healthcare" }
+  ],
+  "leads": [],
+  "appointments": []
+}
